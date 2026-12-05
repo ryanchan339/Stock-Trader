@@ -1,10 +1,10 @@
 {
   "classification": {
-    "accuracy": 0.508056373280999,
-    "precision": 0.49943849212371383,
-    "roc_auc": 0.5101631142512602,
+    "accuracy": 0.5081353634078133,
+    "precision": 0.49938273463611454,
+    "roc_auc": 0.5112627028284131,
     "train_rows": 133647,
-    "test_rows": 70317,
+    "test_rows": 70802,
     "test_start": "2024-01-01",
     "horizon_days": 5,
     "model_preset": "balanced_gbdt",
@@ -15,11 +15,11 @@
     "feature_count": 33
   },
   "backtest": {
-    "total_return": 1.208719532340913,
-    "benchmark_return": 0.5641525073546272,
-    "excess_return": 0.6445670249862858,
-    "max_drawdown": -0.25962168931095275,
-    "sharpe": 1.2325484602788428,
-    "ending_equity": 220871.95323409128
+    "total_return": 1.5826387332413319,
+    "benchmark_return": 0.5913553765111084,
+    "excess_return": 0.9912833567302235,
+    "max_drawdown": -0.2676252835762265,
+    "sharpe": 1.4286312499974811,
+    "ending_equity": 258263.87332413316
   }
 }
